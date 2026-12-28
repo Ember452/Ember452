@@ -9,6 +9,13 @@ Python · TypeScript · Rust
 
 ---
 
+## Tech Stack
+
+- **Languages** — Python, Go, Java, TypeScript, Rust
+- **AI / Agents** — LiteLLM, MCP, OpenAI-compatible APIs
+- **Systems** — Kubernetes, Docker, Linux
+- **UI** — Textual, Tauri v2
+
 ## Open Source
 
 | Project | What it is | My contributions |
